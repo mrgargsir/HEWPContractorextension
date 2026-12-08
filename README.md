@@ -83,7 +83,7 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 
 **🎥 YouTube Channel:** [https://www.youtube.com/@HEWPTools](https://www.youtube.com/@HEWPTools)
 
-**📞 Support:** WhatsApp: +91 97285 32828 | Email: help@mrgargsir.store
+**📞 Support:** WhatsApp: +91 97285 32828 | Email: help@mrgargsir.shop
 
 
 ### 🌐 Estimate Preparation Features (First Tab: **`E. TOOLS`**)
@@ -226,10 +226,10 @@ Complete step-by-step video tutorials available on our YouTube channel:
 
 ### 🆘 Get Help:
 
-- 📧 **Email:** help@mrgargsir.store
+- 📧 **Email:** help@mrgargsir.shop
 - 📱 **WhatsApp:** +91 97285 32828
 - 🌐 **Website:** [https://mrgargsir.github.io/HEWP-Excel-Addins/](https://mrgargsir.github.io/HEWP-Excel-Addins/)
-[https://mrgargsir.store](https://mrgargsir.store)
+[https://mrgargsir.shop](https://mrgargsir.shop)
 
 ### 🌍 Social Media & Community:
 
