@@ -170,7 +170,7 @@ Estimation & Billing Tool is a comprehensive automation Excel toolkit designed s
 ## 💻 System Requirements
 
 ### Minimum Requirements:
-- 🖥️ Windows 7 / 8 / 10 / 11
+- 🖥️ Windows 10 / 11
 - 📊 Microsoft Excel 2016 or later
 - 🌐 Google Chrome browser OR Microsoft Edge
 - 💾 4GB RAM
